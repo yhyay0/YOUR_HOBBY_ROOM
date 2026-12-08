@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#dbe9df" />
+    <title>YOUR HOBBY ROOM</title>
+    <link rel="stylesheet" href="style.css?v=16" />
+    <script src="vendor/pdfjs/pdf.min.js" defer></script>
+    <script src="vendor/jszip/jszip.min.js" defer></script>
+    <script src="vendor/epubjs/epub.min.js" defer></script>
+    <script src="script.js?v=11" defer></script>
+    <script src="books.js?v=2" defer></script>
+    <script src="frames.js" defer></script>
+    <script src="external-link.js?v=2" defer></script>
+    <script src="sound.js?v=4" defer></script>
+  </head>
+  <body>
+    <main class="desktop" aria-label="像素寵物預覽">
+      <div class="sunlight" aria-hidden="true"></div>
+      <div class="horizon" aria-hidden="true"></div>
+      <div class="floor" aria-hidden="true"></div>
+      <div class="room-frames">
+        <button class="room-frame" type="button" aria-label="Edit picture frame 1" style="--x:17.53221%; --y:14.92019%; --width:11.44084%; --height:20.33310%" data-image-width="172" data-image-height="197">
+          <svg class="room-frame-backdrop" viewBox="449 508 293 5" preserveAspectRatio="none"><image href="images/room-background.png?v=2" width="2561" height="1441" /></svg>
+          <svg class="room-frame-art" viewBox="50 84 293 293" preserveAspectRatio="none" aria-hidden="true"><image href="images/room-frames.png" width="1366" height="611" /><rect x="110" y="132" width="172" height="197" fill="#90999a" /><image class="room-frame-photo" x="110" y="132" width="172" height="197" preserveAspectRatio="xMidYMid slice" /></svg>
+        </button>
+        <button class="room-frame" type="button" aria-label="Edit picture frame 2" style="--x:32.05779%; --y:27.34212%; --width:7.88754%; --height:17.14087%" data-image-width="118" data-image-height="166">
+          <svg class="room-frame-backdrop" viewBox="821 641 202 5" preserveAspectRatio="none"><image href="images/room-background.png?v=2" width="2561" height="1441" /></svg>
+          <svg class="room-frame-art" viewBox="422 264 202 247" preserveAspectRatio="none" aria-hidden="true"><image href="images/room-frames.png" width="1366" height="611" /><rect x="464" y="305" width="118" height="166" fill="#90999a" /><image class="room-frame-photo" x="464" y="305" width="118" height="166" preserveAspectRatio="xMidYMid slice" /></svg>
+        </button>
+        <button class="room-frame" type="button" aria-label="Edit picture frame 3" style="--x:43.22530%; --y:10.89521%; --width:11.98750%; --height:31.43650%" data-image-width="235" data-image-height="312">
+          <svg class="room-frame-backdrop" viewBox="1107 610 307 5" preserveAspectRatio="none"><image href="images/room-background.png?v=2" width="2561" height="1441" /></svg>
+          <svg class="room-frame-art" viewBox="708 26 307 453" preserveAspectRatio="none" aria-hidden="true"><image href="images/room-frames.png" width="1366" height="611" /><rect x="744" y="58" width="235" height="312" fill="#90999a" /><image class="room-frame-photo" x="744" y="58" width="235" height="312" preserveAspectRatio="xMidYMid slice" /></svg>
+        </button>
+        <button class="room-frame" type="button" aria-label="Edit picture frame 4" style="--x:58.68801%; --y:29.35461%; --width:8.27802%; --height:20.33310%" data-image-width="150" data-image-height="225">
+          <svg class="room-frame-backdrop" viewBox="1503 716 212 5" preserveAspectRatio="none"><image href="images/room-background.png?v=2" width="2561" height="1441" /></svg>
+          <svg class="room-frame-art" viewBox="1104 292 212 293" preserveAspectRatio="none" aria-hidden="true"><image href="images/room-frames.png" width="1366" height="611" /><rect x="1135" y="326" width="150" height="225" fill="#90999a" /><image class="room-frame-photo" x="1135" y="326" width="150" height="225" preserveAspectRatio="xMidYMid slice" /></svg>
+        </button>
+      </div>
+      <!-- Slice the artwork at its original pixel coordinates and align it to the room background. -->
+      <div class="room-steps">
+        <div class="room-steps-background"></div>
+        <div class="room-step" style="--x:5.23233%; --y:75.57252%"><svg viewBox="151 145 33 126" preserveAspectRatio="none"><image href="images/artboard-13.png" width="501" height="501" /></svg></div>
+        <div class="room-step" style="--x:6.52089%; --y:74.46218%"><svg viewBox="184 129 33 126" preserveAspectRatio="none"><image href="images/artboard-13.png" width="501" height="501" /></svg></div>
+        <div class="room-step" style="--x:7.80945%; --y:73.28244%"><svg viewBox="217 112 33 126" preserveAspectRatio="none"><image href="images/artboard-13.png" width="501" height="501" /></svg></div>
+        <div class="room-step" style="--x:9.09801%; --y:72.10271%"><svg viewBox="250 95 33 126" preserveAspectRatio="none"><image href="images/artboard-13.png" width="501" height="501" /></svg></div>
+        <div class="room-step" style="--x:10.38657%; --y:70.92297%"><svg viewBox="283 78 33 126" preserveAspectRatio="none"><image href="images/artboard-13.png" width="501" height="501" /></svg></div>
+        <div class="room-step" style="--x:11.67513%; --y:69.74323%"><svg viewBox="316 61 34 126" preserveAspectRatio="none"><image href="images/artboard-13.png" width="501" height="501" /></svg></div>
+        <div class="room-step" style="--x:5.23233%; --y:87.30049%"><svg viewBox="151 314 33 125" preserveAspectRatio="none"><image href="images/artboard-13.png" width="501" height="501" /></svg></div>
+        <div class="room-step" style="--x:6.52089%; --y:86.12075%"><svg viewBox="184 297 33 125" preserveAspectRatio="none"><image href="images/artboard-13.png" width="501" height="501" /></svg></div>
+        <div class="room-step" style="--x:7.80945%; --y:84.94101%"><svg viewBox="217 280 33 125" preserveAspectRatio="none"><image href="images/artboard-13.png" width="501" height="501" /></svg></div>
+        <div class="room-step" style="--x:9.09801%; --y:83.76128%"><svg viewBox="250 263 33 125" preserveAspectRatio="none"><image href="images/artboard-13.png" width="501" height="501" /></svg></div>
+        <div class="room-step" style="--x:10.38657%; --y:82.58154%"><svg viewBox="283 246 33 125" preserveAspectRatio="none"><image href="images/artboard-13.png" width="501" height="501" /></svg></div>
+        <div class="room-step" style="--x:11.67513%; --y:81.4018%"><svg viewBox="316 229 34 126" preserveAspectRatio="none"><image href="images/artboard-13.png" width="501" height="501" /></svg></div>
+      </div>
+      <div class="room-link-position">
+        <button id="room-link" class="room-link" type="button" aria-label="External link. Click to open; double-click or press F2 to edit">
+          <svg class="room-link-backdrop" viewBox="64 89 204 117" preserveAspectRatio="none" aria-hidden="true">
+            <mask id="room-link-mask" maskUnits="userSpaceOnUse" x="64" y="89" width="204" height="117" style="mask-type:alpha">
+              <image href="images/Artboard%2014_1.png" width="331" height="295" />
+            </mask>
+            <g mask="url(#room-link-mask)"><svg x="64" y="89" width="204" height="117" viewBox="1390 853 1 117" preserveAspectRatio="none"><image href="images/room-background.png?v=2" width="2561" height="1441" /></svg></g>
+          </svg>
+          <svg class="room-link-art" viewBox="64 89 204 117" preserveAspectRatio="none" aria-hidden="true"><image href="images/Artboard%2014_1.png" width="331" height="295" /></svg>
+        </button>
+        <p id="room-link-message" class="room-link-message" role="status" hidden></p>
+      </div>
+      <div class="can-counter" aria-label="Can balance">
+        <svg class="can-icon" viewBox="0 0 32 32" aria-hidden="true" shape-rendering="crispEdges">
+          <g id="can-artwork">
+          <path fill="#623619" d="M8 3h16v2h3v3h2v15h-2v4h-3v2H8v-2H5v-4H3V8h2V5h3z"/>
+          <path fill="#c18b48" d="M8 5h16v2h3v5H5V7h3zM5 22h22v4h-3v1H8v-1H5z"/>
+          <path fill="#242d13" d="M5 12h22v10H5z"/>
+          <path fill="#ece1a2" d="M9 14h2v6H9zm4 0h4v2h-4zm0 3h4v3h-4zm6-3h2v6h-2zm3 0h2v2h-2z"/>
+          <path fill="#ead39b" d="M9 5h14v2h3v3H6V7h3z"/>
+          </g>
+        </svg>
+        <span id="can-count" tabindex="0" role="textbox" aria-label="Cans. Double-click or press Enter to edit" aria-readonly="true" title="Double-click to edit cans">0</span>
+        <span id="can-error" class="can-error" role="status"></span>
+      </div>
+      <button id="gacha-open" class="gacha-machine" type="button" aria-label="Open cat gacha machine">
+        <svg viewBox="0 0 64 108" aria-hidden="true" shape-rendering="crispEdges">
+          <path fill="#603a3c" d="M10 3h44v3h5v96h-5v3H10v-3H5V6h5z"/>
+          <path fill="#f3b4c2" d="M11 7h42v3h2v17H9V10h2zM9 66h46v33h-3v2H12v-2H9z"/>
+          <path fill="#be6278" d="M9 27h46v4H9zM9 62h46v4H9zM9 96h46v3H9z"/>
+          <path fill="#dbeceb" d="M9 31h46v31H9z"/>
+          <path fill="#d34e5e" d="M10 53h12v8H10z"/><path fill="#ffce59" d="M19 43h10v4h3v8h-3v4H19v-4h-3v-8h3z"/>
+          <path fill="#a77cda" d="M33 37h10v3h3v8h-3v3H33v-3h-3v-8h3z"/>
+          <path fill="#57c788" d="M28 49h10v3h3v7h-3v3H28v-3h-3v-7h3z"/>
+          <path fill="#5bafe4" d="M43 48h8v3h3v8h-3v3h-8v-3h-3v-8h3z"/>
+          <path fill="#593b41" d="M13 78h17v4h3v10H10V82h3z"/><path fill="#c65b83" d="M15 80h14v3H15z"/>
+          <path fill="#604342" d="M42 75h7v3h3v12h-3v3h-7v-3h-3V78h3z"/><path fill="#fff5e8" d="M43 78h5v2h2v8h-2v2h-5v-2h-2v-8h2z"/><path fill="#604342" d="M43 80h2v2h2v2h2v3h-3v-2h-2v-2h-1z"/>
+        </svg>
+        <span class="room-device-title" aria-hidden="true">CAT GACHA</span>
+      </button>
+      <!-- Cover the computer baked into the room with adjacent wall and desk pixels. -->
+      <svg class="focus-device-background" viewBox="564 411 5 116" preserveAspectRatio="none" aria-hidden="true">
+        <image href="images/room-background.png?v=2" width="1365" height="768" />
+      </svg>
+      <button
+        id="focus-device-button"
+        class="focus-device-button"
+        type="button"
+        aria-label="Open Hobby Focus timer"
+      ><img src="images/focus-computer.png" alt="" /><span class="room-device-title" aria-hidden="true">HOBBY FOCUS</span></button>
+
+      <button
+        id="admin-settings-open"
+        class="admin-settings-open"
+        type="button"
+        aria-label="開啟管理設定"
+        title="管理設定"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M19.14 12.94c.04-.3.06-.61.06-.94s-.02-.64-.07-.94l2.03-1.58a.5.5 0 0 0 .12-.63l-1.92-3.32a.5.5 0 0 0-.59-.22l-2.39.96a7.4 7.4 0 0 0-1.62-.93l-.36-2.53A.86.86 0 0 0 13.55 2h-3.1a.86.86 0 0 0-.85.81l-.36 2.53c-.59.24-1.13.55-1.62.93l-2.39-.96a.5.5 0 0 0-.59.22L2.72 8.85a.5.5 0 0 0 .12.63l2.03 1.58c-.05.3-.07.62-.07.94s.02.64.07.94l-2.03 1.58a.5.5 0 0 0-.12.63l1.92 3.32a.5.5 0 0 0 .59.22l2.39-.96c.49.38 1.03.69 1.62.93l.36 2.53a.86.86 0 0 0 .85.81h3.1a.86.86 0 0 0 .85-.81l.36-2.53c.59-.24 1.13-.55 1.62-.93l2.39.96a.5.5 0 0 0 .59-.22l1.92-3.32a.5.5 0 0 0-.12-.63z" />
+          <circle cx="12" cy="12" r="4.25" />
+          <circle cx="12" cy="12" r="3.05" />
+        </svg>
+      </button>
+
+      <div id="pet-container" class="pet-container" role="group" aria-label="寵物動畫預覽"></div>
+    </main>
+
+    <dialog id="room-link-dialog" class="focus-dialog" aria-labelledby="room-link-dialog-title">
+      <form id="room-link-form" class="focus-panel">
+        <header class="focus-header">
+          <div><p class="pet-info-eyebrow">YOUR HOBBY ROOM</p><h2 id="room-link-dialog-title">EDIT LINK</h2></div>
+          <button id="room-link-close" class="pixel-close-button" type="button" aria-label="Close link editor">×</button>
+        </header>
+        <label class="profile-field">WEBSITE LINK:
+          <input id="room-link-url" type="url" placeholder="https://…" autocomplete="url" />
+        </label>
+        <p id="room-link-error" class="pet-profile-error" role="status" aria-live="polite"></p>
+        <div class="book-actions">
+          <button class="book-file-button" type="submit">Save link</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="frame-dialog" class="focus-dialog" aria-labelledby="frame-dialog-title">
+      <section class="focus-panel">
+        <header class="focus-header">
+          <div><p class="pet-info-eyebrow">YOUR HOBBY ROOM</p><h2 id="frame-dialog-title">PICTURE FRAME</h2></div>
+          <button id="frame-close" class="pixel-close-button" type="button" aria-label="Close picture frame window">×</button>
+        </header>
+        <div class="frame-preview"><img id="frame-preview-image" alt="Selected frame image" hidden /><span id="frame-placeholder">No image yet</span></div>
+        <p class="frame-hint">Images are center-cropped to fill the frame and saved automatically.</p>
+        <div class="book-actions">
+          <label class="book-file-button" for="frame-upload">Upload image</label>
+          <input id="frame-upload" class="file-input" type="file" accept="image/*" />
+          <button id="frame-remove" class="book-file-button book-remove-button" type="button">Remove image</button>
+        </div>
+        <p id="frame-status" class="pet-profile-error" role="status" aria-live="polite"></p>
+      </section>
+    </dialog>
+
+    <dialog id="book-dialog" class="focus-dialog book-dialog" aria-labelledby="book-dialog-title">
+      <form id="book-form" class="focus-panel book-panel">
+        <header class="focus-header">
+          <div><p class="pet-info-eyebrow">YOUR HOBBY ROOM</p><h2 id="book-dialog-title">BOOK DETAILS</h2></div>
+          <button id="book-close" class="pixel-close-button" type="button" aria-label="Close book window">×</button>
+        </header>
+        <div class="book-content">
+          <section class="book-cover-column" aria-label="Book cover preview">
+            <div class="book-preview">
+              <img id="book-cover" alt="Book cover" hidden />
+              <div id="book-epub-preview" hidden></div>
+              <span id="book-preview-placeholder">No cover yet</span>
+            </div>
+            <label class="book-file-button" for="book-cover-upload">Edit cover image</label>
+            <input id="book-cover-upload" class="file-input" type="file" accept="image/*" />
+          </section>
+          <section class="book-fields">
+            <label class="profile-field">BOOK NAME:
+              <input id="book-name" type="text" autocomplete="off" placeholder="Book name" />
+            </label>
+            <div class="book-upload-buttons">
+              <label class="book-file-button" for="book-pdf">Upload PDF</label>
+              <input id="book-pdf" class="file-input" type="file" accept=".pdf,application/pdf" />
+              <label class="book-file-button" for="book-epub">Upload EPUB</label>
+              <input id="book-epub" class="file-input" type="file" accept=".epub,application/epub+zip" />
+            </div>
+            <label class="profile-field">BOOK LINK:
+              <input id="book-link" type="url" placeholder="https://…" />
+            </label>
+            <button id="book-load-link" class="book-file-button" type="button">Load link</button>
+            <div id="book-link-loading" class="book-link-loading" hidden>
+              <span class="book-loading-pixels" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span role="status">Loading book link...</span>
+              <button id="book-cancel-load" class="book-file-button" type="button">Cancel loading</button>
+            </div>
+            <fieldset class="book-colors"><legend>STEP COLOR:</legend><div id="book-colors"></div></fieldset>
+          </section>
+        </div>
+        <p id="book-status" class="pet-profile-error" role="status" aria-live="polite"></p>
+        <div class="book-actions">
+          <button id="book-read" class="book-file-button book-read-button" type="button">Read now!</button>
+          <button id="book-save" class="book-file-button" type="submit">Save book</button>
+          <button id="book-remove" class="book-file-button book-remove-button" type="button">Remove book</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="book-remove-confirm" class="reset-confirm-dialog" aria-labelledby="book-remove-title">
+      <section class="reset-confirm-panel">
+        <h2 id="book-remove-title">Remove this saved book and its files?</h2>
+        <p id="book-remove-status" class="pet-profile-error" role="status" aria-live="polite"></p>
+        <footer class="reset-confirm-actions">
+          <button id="book-cancel-remove" class="book-file-button" type="button">Keep book</button>
+          <button id="book-confirm-remove" class="book-file-button book-remove-button" type="button">Yes, remove</button>
+        </footer>
+      </section>
+    </dialog>
+
+    <dialog id="admin-settings-dialog" class="admin-settings-dialog" aria-labelledby="admin-settings-title">
+      <section class="admin-settings-panel">
+        <header class="admin-settings-header">
+          <div>
+            <p class="pet-info-eyebrow">YOUR HOBBY ROOM</p>
+            <h2 id="admin-settings-title">CAT ADMIN SETTINGS</h2>
+          </div>
+          <button
+            id="admin-settings-close"
+            class="pixel-close-button"
+            type="button"
+            aria-label="Close admin settings"
+          >×</button>
+        </header>
+        <p class="admin-settings-description">Built-in cat ZIPs are always available. Add or remove your own ZIPs, or back up and reset browser data.</p>
+        <label class="admin-add-button" for="upload-archive">＋ Add cat ZIP files</label>
+        <input
+          id="upload-archive"
+          class="file-input"
+          type="file"
+          accept=".zip,application/zip"
+          aria-label="Choose cat ZIP files"
+          multiple
+        />
+        <div class="admin-data-controls" role="group" aria-label="Browser data controls">
+          <button id="reset-data-button" class="admin-data-button admin-reset-button" type="button">Reset</button>
+          <button id="export-data-button" class="admin-data-button" type="button">Export</button>
+          <button id="load-data-button" class="admin-data-button" type="button">Load</button>
+          <input
+            id="load-backup-file"
+            class="file-input"
+            type="file"
+            accept=".zip,application/zip"
+            aria-label="Choose a Pixel Pet backup ZIP"
+          />
+        </div>
+        <p id="admin-data-status" class="admin-data-status" role="status" aria-live="polite"></p>
+        <p id="upload-error" class="admin-settings-error" role="status" aria-live="polite"></p>
+        <div id="saved-archives" class="saved-images admin-saved-archives" role="list" aria-label="Saved cat ZIP files"></div>
+      </section>
+    </dialog>
+
+    <dialog
+      id="reset-confirm-dialog"
+      class="reset-confirm-dialog"
+      aria-labelledby="reset-confirm-title"
+      aria-describedby="reset-confirm-description"
+    >
+      <section class="reset-confirm-panel">
+        <h2 id="reset-confirm-title">Reset cat information?</h2>
+        <p id="reset-confirm-description">
+          This clears each cat's saved profile and your Hobby Room selection, but keeps all cat ZIP files in Admin
+          Settings. Cat names return to their ZIP filenames; other profile fields are cleared. Radio settings reset
+          to the default list, including Lofi 24/7. This cannot be undone.
+          Drawn cats, saved books, the external link and frame images are removed and cans reset to zero. A new setup receives the first-login gift again.
+          Export a backup first if you want to keep your data.
+        </p>
+        <footer class="reset-confirm-actions">
+          <button id="reset-back-button" class="admin-data-button" type="button">Back</button>
+          <button id="reset-confirm-button" class="admin-data-button admin-reset-button" type="button">Confirm</button>
+        </footer>
+      </section>
+    </dialog>
+
+    <dialog id="pet-info-dialog" class="pet-info-dialog" aria-labelledby="pet-info-title">
+      <form id="pet-profile-form" class="pet-profile-form">
+        <header class="pet-info-header">
+          <div>
+            <p class="pet-info-eyebrow">PIXEL PET PROFILE</p>
+            <h2
+              id="pet-info-title"
+              tabindex="0"
+              title="Double-click or press Enter to edit the cat's name"
+            >CAT PROFILE</h2>
+          </div>
+          <div class="pet-profile-header-actions">
+            <button id="pet-remove-reveal" class="pet-remove-reveal" type="button" aria-label="Double-click to reveal remove cat" title="Double-click to reveal remove cat">.</button>
+            <button id="pet-remove" class="book-file-button book-remove-button" type="button" hidden>Remove cat</button>
+            <button
+              id="pet-info-close"
+              class="pixel-close-button"
+              type="button"
+              aria-label="Save and close profile"
+              title="Save and close"
+            >×</button>
+          </div>
+        </header>
+
+        <div class="pet-info-content">
+          <section class="pet-live-column" aria-label="Cat live view and current action">
+            <div class="pet-live-view">
+              <canvas id="pet-live-canvas" aria-label="Live view of this cat"></canvas>
+            </div>
+            <p id="pet-live-action" role="status">STATUS: WALKING</p>
+          </section>
+
+          <div class="pet-profile-fields">
+            <div class="profile-field" data-profile-edit>
+              <span id="pet-age-label">AGE (SPENT TIME):</span>
+              <div id="pet-age" class="spent-time-control" role="group" aria-labelledby="pet-age-label">
+                <input name="age" type="hidden" />
+              </div>
+            </div>
+            <div class="profile-field" data-profile-edit>
+              <span id="profile-relationship-label">RELATIONSHIP (BETWEEN PROJECTS):</span>
+              <div class="relationship-slider">
+                <input id="pet-relationship" name="relationshipPercent" type="range" min="0" max="100" step="1" value="0" aria-labelledby="profile-relationship-label" aria-describedby="pet-relationship-value" />
+                <output id="pet-relationship-value" for="pet-relationship">0%</output>
+              </div>
+              <p id="pet-relationship-notes" class="temperament-notes" hidden></p>
+            </div>
+            <div class="profile-field" data-profile-edit>
+              <span id="profile-characteristics-label">CHARACTERISTICS:</span>
+              <div class="profile-tags" data-profile-tags="characteristics" role="group" aria-labelledby="profile-characteristics-label"></div>
+            </div>
+            <div class="profile-field" data-profile-edit>
+              <span id="profile-temperament-label">EXTROVERT / INTROVERT:</span>
+              <div class="temperament-slider">
+                <span aria-hidden="true">E</span>
+                <input id="pet-temperament" name="temperamentBalance" type="range" min="0" max="100" step="1" value="50" aria-labelledby="profile-temperament-label" aria-describedby="pet-temperament-value" />
+                <span aria-hidden="true">I</span>
+              </div>
+              <output id="pet-temperament-value" for="pet-temperament"></output>
+              <p id="pet-temperament-notes" class="temperament-notes" hidden></p>
+            </div>
+            <div class="profile-field" data-profile-edit>
+              <span id="profile-favourites-label">PERSONAL FAVOURITES:</span>
+              <div class="profile-tags" data-profile-tags="favourites" role="group" aria-labelledby="profile-favourites-label"></div>
+            </div>
+          </div>
+        </div>
+
+        <p id="pet-profile-error" class="pet-profile-error" aria-live="polite"></p>
+      </form>
+    </dialog>
+
+    <dialog id="pet-remove-confirm" class="reset-confirm-dialog" aria-labelledby="pet-remove-title">
+      <section class="reset-confirm-panel">
+        <h2 id="pet-remove-title">Remove this cat?</h2>
+        <p id="pet-remove-description"></p>
+        <p id="pet-remove-error" class="pet-profile-error" role="status" aria-live="polite"></p>
+        <footer class="reset-confirm-actions">
+          <button id="pet-remove-cancel" class="book-file-button" type="button">Keep cat</button>
+          <button id="pet-remove-confirm-button" class="book-file-button book-remove-button" type="button">Remove cat</button>
+        </footer>
+      </section>
+    </dialog>
+
+    <dialog id="welcome-dialog" class="welcome-dialog" aria-labelledby="welcome-dialog-heading">
+      <form id="welcome-wizard" class="welcome-wizard">
+        <header class="welcome-header">
+          <div>
+            <p class="pet-info-eyebrow">YOUR HOBBY ROOM</p>
+            <h2 id="welcome-dialog-heading">HOBBY ROOM SETUP</h2>
+          </div>
+          <span id="welcome-page-count" class="welcome-page-count">PAGE 1 / 8</span>
+        </header>
+
+        <section class="welcome-page" data-welcome-page="0" aria-labelledby="welcome-page-heading">
+          <h1 id="welcome-page-heading">Welcome to your Hobby Room!</h1>
+          <div class="welcome-cat-carousel" aria-label="Choose a cat">
+            <button id="welcome-cat-previous" class="welcome-arrow" type="button" aria-label="Previous cat">◀</button>
+            <figure class="welcome-cat-card">
+              <canvas id="welcome-cat-canvas" width="180" height="160" aria-label="Selected cat preview"></canvas>
+              <figcaption id="welcome-cat-name">Loading cats…</figcaption>
+            </figure>
+            <button id="welcome-cat-next" class="welcome-arrow" type="button" aria-label="Next cat">▶</button>
+          </div>
+          <p class="welcome-copy">
+            Here is a place for you to collect and grow your hobbies.<br />
+            Each hobby will grow as a kitty in this space.<br />
+            Choose your first hobby and start!
+          </p>
+          <button id="welcome-load-data" class="welcome-manage-button" type="button">Load data</button>
+          <input
+            id="welcome-load-backup-file"
+            class="file-input"
+            type="file"
+            accept=".zip,application/zip"
+            aria-label="Choose a Hobby Room backup ZIP"
+          />
+        </section>
+
+        <section class="welcome-page" data-welcome-page="1" aria-labelledby="welcome-name-heading" hidden>
+          <p class="welcome-step-kicker">YOUR FIRST HOBBY KITTY · 1 / 6</p>
+          <h2 id="welcome-name-heading">What should we call your kitty?</h2>
+          <div class="profile-field welcome-profile-field" data-profile-edit>
+            <span id="welcome-name-label">NAME:</span>
+            <input name="name" type="text" maxlength="80" autocomplete="off" aria-labelledby="welcome-name-label" />
+          </div>
+        </section>
+
+        <section class="welcome-page" data-welcome-page="2" aria-labelledby="welcome-age-heading" hidden>
+          <p class="welcome-step-kicker">YOUR FIRST HOBBY KITTY · 2 / 6</p>
+          <h2 id="welcome-age-heading">How old is your kitty?</h2>
+          <div class="profile-field welcome-profile-field" data-profile-edit>
+            <span id="welcome-age-label">AGE (SPENT TIME):</span>
+            <div id="welcome-age" class="spent-time-control" role="group" aria-labelledby="welcome-age-label">
+              <input name="age" type="hidden" />
+            </div>
+          </div>
+        </section>
+
+        <section class="welcome-page" data-welcome-page="3" aria-labelledby="welcome-relationship-heading" hidden>
+          <p class="welcome-step-kicker">YOUR FIRST HOBBY KITTY · 3 / 6</p>
+          <h2 id="welcome-relationship-heading">How are you connected?</h2>
+          <div class="profile-field welcome-profile-field" data-profile-edit>
+            <span id="welcome-relationship-label">RELATIONSHIP (BETWEEN PROJECTS):</span>
+            <div class="relationship-slider">
+              <input id="welcome-relationship" name="relationshipPercent" type="range" min="0" max="100" step="1" value="0" aria-labelledby="welcome-relationship-label" aria-describedby="welcome-relationship-value" />
+              <output id="welcome-relationship-value" for="welcome-relationship">0%</output>
+            </div>
+            <p id="welcome-relationship-notes" class="temperament-notes" hidden></p>
+          </div>
+        </section>
+
+        <section class="welcome-page" data-welcome-page="4" aria-labelledby="welcome-characteristics-heading" hidden>
+          <p class="welcome-step-kicker">YOUR FIRST HOBBY KITTY · 4 / 6</p>
+          <h2 id="welcome-characteristics-heading">What is your kitty like?</h2>
+          <div class="profile-field welcome-profile-field" data-profile-edit>
+            <span id="welcome-characteristics-label">CHARACTERISTICS:</span>
+            <div class="profile-tags" data-profile-tags="characteristics" role="group" aria-labelledby="welcome-characteristics-label"></div>
+          </div>
+        </section>
+
+        <section class="welcome-page" data-welcome-page="5" aria-labelledby="welcome-temperament-heading" hidden>
+          <p class="welcome-step-kicker">YOUR FIRST HOBBY KITTY · 5 / 6</p>
+          <h2 id="welcome-temperament-heading">How does your kitty recharge?</h2>
+          <div class="profile-field welcome-profile-field" data-profile-edit>
+            <span id="welcome-temperament-label">EXTROVERT / INTROVERT:</span>
+            <div class="temperament-slider">
+              <span aria-hidden="true">E</span>
+              <input id="welcome-temperament" name="temperamentBalance" type="range" min="0" max="100" step="1" value="50" aria-labelledby="welcome-temperament-label" aria-describedby="welcome-temperament-value" />
+              <span aria-hidden="true">I</span>
+            </div>
+            <output id="welcome-temperament-value" for="welcome-temperament"></output>
+            <p id="welcome-temperament-notes" class="temperament-notes" hidden></p>
+          </div>
+        </section>
+
+        <section class="welcome-page" data-welcome-page="6" aria-labelledby="welcome-favourites-heading" hidden>
+          <p class="welcome-step-kicker">YOUR FIRST HOBBY KITTY · 6 / 6</p>
+          <h2 id="welcome-favourites-heading">What does your kitty love?</h2>
+          <div class="profile-field welcome-profile-field" data-profile-edit>
+            <span id="welcome-favourites-label">PERSONAL FAVOURITES:</span>
+            <div class="profile-tags" data-profile-tags="favourites" role="group" aria-labelledby="welcome-favourites-label"></div>
+          </div>
+        </section>
+
+        <section class="welcome-page welcome-review-page" data-welcome-page="7" aria-labelledby="welcome-review-heading" hidden>
+          <p class="welcome-step-kicker">READY TO BEGIN</p>
+          <h2 id="welcome-review-heading">Your hobby kitty</h2>
+          <div class="welcome-review">
+            <figure class="welcome-cat-card">
+              <canvas id="welcome-review-canvas" width="180" height="160" aria-label="Final cat preview"></canvas>
+              <figcaption id="welcome-review-name"></figcaption>
+            </figure>
+            <dl class="welcome-review-details">
+              <div><dt>AGE (SPENT TIME)</dt><dd id="welcome-review-age"></dd></div>
+              <div><dt>RELATIONSHIP</dt><dd id="welcome-review-relationship"></dd></div>
+              <div><dt>CHARACTERISTICS</dt><dd id="welcome-review-characteristics"></dd></div>
+              <div><dt>EXTROVERT / INTROVERT</dt><dd id="welcome-review-temperament"></dd></div>
+              <div><dt>PERSONAL FAVOURITES</dt><dd id="welcome-review-favourites"></dd></div>
+            </dl>
+          </div>
+        </section>
+
+        <p id="welcome-error" class="welcome-error" role="status" aria-live="polite"></p>
+        <footer class="welcome-navigation">
+          <button id="welcome-back" class="welcome-nav-button" type="button" hidden>← Back</button>
+          <span></span>
+          <button id="welcome-next" class="welcome-nav-button" type="button">Next →</button>
+          <button id="welcome-save" class="welcome-nav-button welcome-save-button" type="button" hidden>Save &amp; Start</button>
+        </footer>
+      </form>
+    </dialog>
+
+    <dialog id="welcome-gift-dialog" class="focus-dialog welcome-gift-dialog" aria-labelledby="welcome-gift-title" aria-describedby="welcome-gift-description">
+      <section class="focus-panel welcome-gift-panel">
+        <p class="pet-info-eyebrow">YOUR HOBBY ROOM</p>
+        <h2 id="welcome-gift-title">CONGRATULATIONS!</h2>
+        <div class="welcome-gift-art" aria-hidden="true">
+          <span class="welcome-gift-sparkle">✦</span>
+          <svg viewBox="0 0 32 32" shape-rendering="crispEdges"><use href="#can-artwork" /></svg>
+          <span class="welcome-gift-sparkle">✦</span>
+        </div>
+        <p id="welcome-gift-description">Your first-login gift: 5 free cans of cat food!</p>
+        <p id="welcome-gift-error" class="welcome-error" role="status" aria-live="polite"></p>
+        <button id="welcome-gift-close" class="welcome-nav-button" type="button">Let's go!</button>
+      </section>
+    </dialog>
+
+    <dialog id="gacha-dialog" class="focus-dialog" aria-labelledby="gacha-title">
+      <section class="focus-panel gacha-panel">
+        <header class="focus-header">
+          <div><p class="pet-info-eyebrow">YOUR HOBBY ROOM</p><h2 id="gacha-title">CAT GACHA</h2></div>
+          <button id="gacha-close" class="pixel-close-button" type="button" aria-label="Close gacha window">×</button>
+        </header>
+        <p>Draw a new hobby kitty for 5 cans!</p>
+        <div id="gacha-animation" class="gacha-animation" aria-hidden="true"><span>★</span></div>
+        <div id="gacha-result" class="gacha-result" hidden>
+          <canvas id="gacha-cat-canvas" width="220" height="180" aria-label="Your new cat"></canvas>
+          <form id="gacha-name-form" class="gacha-name-form">
+            <label for="gacha-cat-name">NAME YOUR NEW CAT</label>
+            <input id="gacha-cat-name" type="text" autocomplete="off" required />
+            <button id="gacha-edit" class="welcome-nav-button" type="submit">Save name &amp; edit cat information</button>
+          </form>
+        </div>
+        <p id="gacha-status" class="gacha-status" role="status" aria-live="polite"></p>
+        <button id="gacha-draw" class="gacha-draw-button" type="button">DRAW · 5 CANS</button>
+      </section>
+    </dialog>
+
+    <dialog id="focus-dialog" class="focus-dialog" aria-labelledby="focus-dialog-title">
+      <section class="focus-panel">
+        <header class="focus-header">
+          <div>
+            <p class="pet-info-eyebrow">YOUR HOBBY ROOM</p>
+            <h2 id="focus-dialog-title">HOBBY FOCUS</h2>
+          </div>
+          <button
+            id="focus-dialog-close"
+            class="pixel-close-button"
+            type="button"
+            aria-label="Close focus window"
+          >×</button>
+        </header>
+        <div class="focus-cat-picker" aria-label="Choose a cat to focus with">
+          <button id="focus-cat-previous" class="focus-arrow" type="button" aria-label="Previous cat">◀</button>
+          <figure class="focus-cat-card">
+            <div class="focus-cat-preview">
+              <canvas id="focus-cat-canvas" width="220" height="180" aria-label="Live cat preview"></canvas>
+            </div>
+            <figcaption id="focus-cat-name">No cats in the room</figcaption>
+            <p id="focus-cat-status" class="focus-cat-status"></p>
+          </figure>
+          <button id="focus-cat-next" class="focus-arrow" type="button" aria-label="Next cat">▶</button>
+        </div>
+        <output id="focus-timer" class="focus-timer" aria-label="Elapsed hobby focus time" aria-live="off">00:00:00</output>
+        <button id="focus-toggle" class="focus-toggle" type="button" disabled>FOCUS!</button>
+        <p id="focus-description" class="focus-description">
+          Click FOCUS! to start recording hobby spent time and let your hobby grow!
+        </p>
+        <p class="focus-reward-description">Earn 1 can for every full hour in a single focus session. Unfinished hours do not carry over.</p>
+        <p class="focus-reward-countdown">Next can in <output id="focus-reward-time" aria-label="Time until the next can">01:00:00</output></p>
+        <p id="focus-error" class="focus-error" role="alert"></p>
+      </section>
+    </dialog>
+
+    <section id="lofi-player" class="lofi-player" aria-label="Lo-Fi internet radio player">
+      <audio id="lofi-audio" preload="none" aria-hidden="true"></audio>
+      <button
+        id="lofi-hide-player"
+        class="lofi-hide-player"
+        type="button"
+        aria-label="Hide radio player"
+        title="Hide radio player"
+      >-</button>
+      <div class="lofi-station">
+        <button
+          id="lofi-station-toggle"
+          class="lofi-station-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="lofi-station-list"
+          aria-label="Show radio stations"
+          title="Drag to move; click to select a station"
+        >
+          <span class="lofi-station-copy">
+            <span class="lofi-eyebrow"><span class="lofi-live-indicator" aria-hidden="true"></span> LO-FI RADIO</span>
+            <span id="lofi-station-name" class="lofi-station-name">Finding stations…</span>
+          </span>
+        </button>
+        <a
+          id="lofi-station-homepage"
+          class="lofi-station-homepage"
+          target="_blank"
+          rel="noopener noreferrer"
+          hidden
+        >Station homepage</a>
+        <p id="lofi-status" class="lofi-status" role="status" aria-live="polite">Loading public streams…</p>
+      </div>
+      <div class="lofi-controls">
+        <div class="lofi-adjustments">
+          <label class="lofi-adjustment">
+            <span>VOL</span>
+            <input id="lofi-volume" type="range" min="0" max="1" step="0.01" value="0.7" aria-label="Radio volume" />
+          </label>
+          <label class="lofi-adjustment">
+            <span>TRANS.</span>
+            <input id="lofi-transparency" type="range" min="0.1" max="0.8" step="0.01" value="0.34" aria-label="Player background transparency" />
+          </label>
+        </div>
+        <button id="lofi-play" class="lofi-control-button lofi-play-button" type="button" aria-label="Play radio" disabled>▶</button>
+      </div>
+      <div id="lofi-station-list" class="lofi-station-list" role="region" aria-label="Available radio stations" aria-hidden="true" inert>
+        <p id="lofi-station-storage-error" class="lofi-station-storage-error" role="status" aria-live="polite" hidden></p>
+        <div id="lofi-station-options" class="lofi-station-options" role="list" aria-label="Radio stations"></div>
+        <button id="lofi-add-station-open" class="lofi-add-station-button" type="button">＋ Add station</button>
+        <form id="lofi-custom-station-form" class="lofi-custom-station-form" hidden>
+          <label>
+            <span>Station name</span>
+            <input name="name" type="text" maxlength="80" required autocomplete="off" />
+          </label>
+          <label>
+            <span>HTTPS stream URL</span>
+            <input name="streamUrl" type="url" required inputmode="url" placeholder="https://…" />
+          </label>
+          <label>
+            <span>Homepage (optional)</span>
+            <input name="homepage" type="url" inputmode="url" placeholder="https://…" />
+          </label>
+          <p id="lofi-custom-station-error" class="lofi-custom-station-error" role="status" aria-live="polite"></p>
+          <div class="lofi-custom-station-actions">
+            <button type="submit">Add station</button>
+            <button id="lofi-add-station-cancel" type="button">Cancel</button>
+          </div>
+        </form>
+      </div>
+    </section>
+    <button
+      id="lofi-show-player"
+      class="lofi-show-player"
+      type="button"
+      aria-label="Show radio player; drag to move"
+      aria-controls="lofi-player"
+      title="Drag to move; click to show radio player"
+      hidden
+    >♫</button>
+  </body>
+</html>

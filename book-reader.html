@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Book Reader - Your Hobby Room</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      body { display: flex; flex-direction: column; min-width: 0; height: 100vh; }
+      .reader-header { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; padding: 12px; background: #e8f1e7; border-bottom: 4px solid #365c40; }
+      .reader-header h1 { flex: 1; margin: 0; font: 700 16px "Courier New", monospace; }
+      #reader-status { margin: 0; padding: 0 12px; color: #78463f; font: 700 12px "Courier New", monospace; }
+      #reader-status:not(:empty) { padding-top: 10px; }
+      #reader-view { flex: 1; min-height: 0; background: white; }
+    </style>
+    <script defer src="vendor/jszip/jszip.min.js"></script>
+    <script defer src="vendor/epubjs/epub.min.js"></script>
+    <script defer src="book-reader.js"></script>
+    <script defer src="sound.js?v=3"></script>
+  </head>
+  <body>
+    <header class="reader-header">
+      <h1 id="reader-title">Book Reader</h1>
+      <button id="reader-previous" class="book-file-button" type="button" disabled>Previous</button>
+      <button id="reader-next" class="book-file-button" type="button" disabled>Next</button>
+    </header>
+    <p id="reader-status" role="status" aria-live="polite">Loading book...</p>
+    <main id="reader-view" aria-label="Book pages"></main>
+  </body>
+</html>
